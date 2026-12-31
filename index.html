@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Discover Tempo running shoes, breathable apparel and accessories. A demo running store for India.">
+  <title>Tempo Running — Performance shoes and apparel</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" href="assets/hero.jpg" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="store.js" defer></script><script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="notice"><button data-info="delivery"><i data-icon="truck"></i>Free shipping from ₹2,999<span class="sep">•</span>Portfolio demo</button></div>
+  <header class="head">
+    <div class="wrap nav">
+      <button class="icon mobile" data-action="menu" aria-label="Open menu"><i data-icon="menu"></i></button>
+      <a class="logo" href="#home" aria-label="Tempo home"><img src="assets/tempo.svg" alt="Tempo"></a>
+      <nav class="links" aria-label="Shop"><a href="#new">New Arrivals</a><a href="#shoes">Shoes</a><a href="#apparel">Apparel</a><a href="#accessories">Accessories</a><a href="#sale" class="sale">Sale</a></nav>
+      <div class="actions">
+        <button class="icon" data-action="search" aria-label="Search products"><i data-icon="search"></i></button>
+        <a href="#wishlist" class="icon" id="wishLink" aria-label="Wishlist"><i data-icon="heart"></i></a>
+        <button class="icon" data-action="bag" id="bagLink" aria-label="Shopping bag"><i data-icon="bag"></i><span id="counter" hidden>0</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="content" tabindex="-1"></main>
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div><a class="logo" href="#home"><img src="assets/tempo.svg" alt="Tempo home"></a><p>Running gear for every pace.</p></div>
+        <div><h3>Shop</h3><a href="#all">All products</a><a href="#shoes">Shoes</a><a href="#apparel">Apparel</a><a href="#accessories">Accessories</a></div>
+        <div><h3>Help</h3><button data-info="sizes">Size guide</button><button data-info="delivery">Shipping &amp; returns</button><button data-info="about">About Tempo</button></div>
+        <div><h3>My shopping</h3><a href="#wishlist">Wishlist</a><button data-action="bag">Shopping bag</button><button data-action="orders">Demo orders</button></div>
+      </div>
+      <div class="end"><span>© 2026 Tempo Running</span><span>India &nbsp; / &nbsp; INR ₹</span></div>
+    </div>
+  </footer>
+  <dialog id="overlay" aria-labelledby="modalTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>Please enable JavaScript to shop the Tempo collection.</noscript>
+</body>
+</html>
+
